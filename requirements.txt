@@ -1,0 +1,10 @@
+# Versions of the Google Colab runtime used for the reported run (Python 3.13).
+# Colab already ships these packages; this file is for running the notebook locally.
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+matplotlib==3.10.0
+torch==2.14.1
+sentence-transformers==5.7.0
+transformers==5.22.1
+joblib==1.6.0
