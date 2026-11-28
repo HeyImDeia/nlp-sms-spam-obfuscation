@@ -1,6 +1,7 @@
 # Only the code submission goes to GitHub; report, slides, appendix and the original files stay local.
 /*
 !/.gitignore
+!/.gitattributes
 !/README.md
 !/sms_spam_obfuscation.ipynb
 !/requirements.txt

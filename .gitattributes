@@ -1,0 +1,5 @@
+# Keep data and outputs byte-exact (the data SHA-256 and CSV hashes are checked).
+data/** -text
+outputs/** -text
+models/** binary
+*.ipynb -text
